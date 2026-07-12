@@ -1,0 +1,8 @@
+CREATE Customers
+GOTO Customers
+HEADS Name, Age AS string, integer
+INSERT Paco AT Name
+INSERT 32 AT Age
+PUSH
+GET Age WHERE Name==Paco
+--Output: [32]
