@@ -1,6 +1,5 @@
 import operator
 
-# Mapa d'operadors suportats per Flint
 OPERATORS = {
     "==": operator.eq,
     "!=": operator.ne,
@@ -87,7 +86,6 @@ def pushItem(tree: dict, ptr: str):
 def getItem(tree: dict, ptr: str, target_col: str, cond_col: str, op_str: str, cond_val: str) -> list:
     results = []
     
-    # Si l'operador no existeix, cancel·lem
     if op_str not in OPERATORS:
         print(f"Error: Operador '{op_str}' no reconegut.")
         return results
@@ -97,9 +95,7 @@ def getItem(tree: dict, ptr: str, target_col: str, cond_col: str, op_str: str, c
     if "rows" in tree[ptr]:
         for row in tree[ptr]["rows"]:
             val_actual = row.get(cond_col)
-            
-            # Apliquem el casting automàtic al valor de cerca segons el tipus real
-            # (Si el valor de la cel·la és int, convertim el cond_val a int per poder comparar)
+
             try:
                 if isinstance(val_actual, int):
                     c_val = int(cond_val)

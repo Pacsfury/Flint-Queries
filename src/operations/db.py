@@ -1,5 +1,5 @@
 import re
-import functions as f
+import operations.functions as f
 
 database: dict = {}
 pointer: str = ""

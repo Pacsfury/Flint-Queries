@@ -1,5 +1,5 @@
 import re
-import db
+import operations.db as db
 
 def execute(line: str):
     line = line.strip()

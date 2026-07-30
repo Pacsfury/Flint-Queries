@@ -4,5 +4,8 @@ HEADS Name, Age AS string, integer
 INSERT Paco AT Name
 INSERT 32 AT Age
 PUSH
+INSERT Paco AT Name
+INSERT 37 AT Age
+PUSH
 GET Age WHERE Name==Paco
---Output: [32]
+--Output: [32, 37]
